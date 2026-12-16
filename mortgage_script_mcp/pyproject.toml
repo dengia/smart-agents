@@ -1,0 +1,13 @@
+[project]
+name = "mortgage-script-mcp"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.2,<2",
+]
+
+[project.scripts]
+mortgage-script-mcp = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]

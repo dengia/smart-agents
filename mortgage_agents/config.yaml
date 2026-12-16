@@ -1,0 +1,23 @@
+provider:
+  api_key_env: OPENROUTER_API_KEY
+  base_url: https://openrouter.ai/api/v1
+  model: openai/gpt-4o-mini
+
+# OpenAI alternative:
+# provider:
+#   api_key_env: OPENAI_API_KEY
+#   base_url: https://api.openai.com/v1
+#   model: gpt-4o-mini
+
+mcp:
+  # Windows: change both python paths to .venv/Scripts/python.exe
+  command: ../mortgage_mcp_server/.venv/bin/python
+  args:
+    - ../mortgage_mcp_server/main.py
+  script_command: ../mortgage_script_mcp/.venv/bin/python
+  script_args:
+    - ../mortgage_script_mcp/main.py
+
+agent:
+  max_turns: 12
+
